@@ -260,7 +260,7 @@ const JewelleryStore = () => {
   const t = (key) => translations[language][key] || translations['en'][key];
 
   const businessInfo = {
-    name: '鑫联金铺珠宝行',
+    name: '鑫莲金铺珠宝行',
     nameEng: 'XIN LIAN GOLD JEWELLERY',
     phone: '+60 19-207 3368',
     displayPhone: '019-207 3368',
@@ -363,7 +363,7 @@ const JewelleryStore = () => {
   useEffect(() => {
     const welcomeMessages = {
       en: 'Hello! Welcome to XIN LIAN GOLD JEWELLERY 😊 How can I help you today?',
-      zh: '您好！欢迎来到鑫联金铺珠宝行 😊 我能如何帮您？',
+      zh: '您好！欢迎来到鑫莲金铺珠宝行 😊 我能如何帮您？',
       ms: 'Halo! Selamat datang di XIN LIAN GOLD JEWELLERY 😊 Bagaimana saya boleh membantu?'
     };
     setChatMessages([{ id: 1, text: welcomeMessages[language], sender: 'bot' }]);
